@@ -10,7 +10,7 @@ For this demo, we will use 2 master and 2 worker node to create a multi master k
 * ssh access from master node to all machines (master & worker).
 * ssh access can be given to any account. ssh through root is not mandatory
 
-In this step we will install kubelet and kubeadm on the below nodes
+In this step we will install kubelet and kubeadm on the below nodes (Test-Only No-HA)
 
 * master1
 * master2
